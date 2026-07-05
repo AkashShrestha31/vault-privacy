@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Vault</title>
+<style>
+  :root{
+    --ink:#0e1626;
+    --ink-soft:#33415c;
+    --muted:#647089;
+    --line:#e3e7ef;
+    --bg:#f6f8fb;
+    --paper:#ffffff;
+    --accent:#3b5bdb;
+    --accent-soft:#eef2ff;
+    --good:#0b7a5b;
+    --edit:#b45309;
+    --edit-bg:#fff7ed;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink-soft);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 96px;}
+
+  /* Header */
+  header{
+    background:linear-gradient(160deg,#0e1626 0%,#1b2942 100%);
+    color:#fff;
+    padding:56px 0 44px;
+    margin-bottom:40px;
+  }
+  header .wrap{padding-bottom:0;}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;font-weight:600;letter-spacing:.02em;
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.16);
+    color:#c7d2fe;
+    padding:6px 13px;border-radius:999px;margin-bottom:22px;
+  }
+  header h1{
+    font-size:38px;line-height:1.1;margin:0 0 10px;
+    color:#fff;font-weight:800;letter-spacing:-.02em;
+  }
+  header p{margin:0;color:#aeb9d0;font-size:16px;}
+  .meta{
+    margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 26px;
+    font-size:13.5px;color:#8b97b3;
+  }
+  .meta b{color:#cdd6ea;font-weight:600;}
+
+  /* Lead */
+  .lead{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-left:4px solid var(--accent);
+    border-radius:12px;
+    padding:22px 24px;
+    margin:0 0 40px;
+    font-size:17px;color:var(--ink-soft);
+  }
+  .lead strong{color:var(--ink);}
+
+  /* Sections */
+  section{margin:0 0 38px;}
+  h2{
+    font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 4px;
+    display:flex;align-items:baseline;gap:10px;
+  }
+  h2 .n{
+    font-variant-numeric:tabular-nums;color:var(--muted);font-weight:600;
+  }
+  h3{
+    font-size:22px;color:var(--ink);margin:2px 0 14px;font-weight:700;letter-spacing:-.01em;
+  }
+  p{margin:0 0 14px;}
+  a{color:var(--accent);}
+  ul{margin:0 0 14px;padding-left:0;list-style:none;}
+  ul li{
+    position:relative;padding:4px 0 4px 26px;
+  }
+  ul li::before{
+    content:"";position:absolute;left:6px;top:14px;
+    width:6px;height:6px;border-radius:50%;background:var(--accent);
+  }
+
+  /* Zero-collect panel */
+  .collect{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:8px 20px;margin:0 0 14px;
+  }
+  .collect .row{
+    display:flex;align-items:center;gap:14px;
+    padding:13px 0;border-bottom:1px solid var(--line);
+  }
+  .collect .row:last-child{border-bottom:none;}
+  .collect .tick{
+    flex:none;width:22px;height:22px;border-radius:50%;
+    background:#e7f6f0;color:var(--good);
+    display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;
+  }
+  .collect .row span.t{color:var(--ink);font-weight:600;}
+  .mono{
+    font-family:"SF Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:14px;
+  }
+
+  /* Callouts */
+  .note{
+    background:var(--accent-soft);border:1px solid #dbe2ff;border-radius:10px;
+    padding:14px 18px;margin:0 0 14px;font-size:15.5px;color:#31407a;
+  }
+  .edit{
+    background:var(--edit-bg);border:1px dashed #f0b47c;border-radius:8px;
+    padding:2px 7px;color:var(--edit);font-weight:600;font-size:.94em;
+    font-family:"SF Mono",ui-monospace,monospace;
+  }
+
+  /* Footer */
+  footer{
+    border-top:1px solid var(--line);margin-top:20px;padding-top:26px;
+    font-size:14px;color:var(--muted);
+  }
+  footer a{font-weight:600;}
+
+  @media (max-width:560px){
+    header h1{font-size:30px;}
+    h3{font-size:20px;}
+    body{font-size:16px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header{background:#0e1626 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="badge">🔒 Zero-knowledge · Encrypted on-device</span>
+    <h1>Privacy Policy</h1>
+    <p>Vault — a private, offline vault for your photos, documents and credentials.</p>
+    <div class="meta">
+      <div><b>Effective:</b> <span class="edit">1 July 2026</span></div>
+      <div><b>Developer:</b> <span class="edit">Akash Shrestha</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="lead">
+    <strong>Vault is built so we never see your data.</strong> Your files, passwords and encryption
+    keys stay on your device, protected by a key derived from your PIN that never leaves the phone.
+    We operate no servers that can read your content, and we do not have — and cannot create — a way
+    to recover or access what is inside your vault.
+  </div>
+
+  <section>
+    <h2><span class="n">01</span> Our approach</h2>
+    <h3>Privacy by architecture, not by promise</h3>
+    <p>
+      Vault is a zero-knowledge, offline application. Everything you store is encrypted on your
+      device using AES-256 before it is written to storage. The encryption key is derived on-device
+      from your PIN and is never transmitted to us or any third party. Because of this design, we are
+      technically unable to view, decrypt, recover, or hand over your vault contents.
+    </p>
+    <p>
+      This policy explains what limited information the app handles, what stays exclusively on your
+      device, and the few third parties involved when you choose to make a purchase.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span> Information we do not collect</h2>
+    <h3>What never leaves your device</h3>
+    <div class="collect">
+      <div class="row"><span class="tick">✓</span><span class="t">Your photos, videos, documents and files</span></div>
+      <div class="row"><span class="tick">✓</span><span class="t">Your passwords, passkeys, cards, notes and 2FA secrets</span></div>
+      <div class="row"><span class="tick">✓</span><span class="t">Your PIN, recovery phrase and encryption keys</span></div>
+      <div class="row"><span class="tick">✓</span><span class="t">Break-in photos and location captures</span></div>
+      <div class="row"><span class="tick">✓</span><span class="t">Text recognized by on-device OCR and your search history</span></div>
+      <div class="row"><span class="tick">✓</span><span class="t">Your access log and vault activity</span></div>
+    </div>
+    <p>
+      We do not operate accounts, we do not require an email or phone number to use the app, and we do
+      not sell or share any personal data. There is no advertising and no third-party tracking.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span> What stays on your device</h2>
+    <h3>Local, encrypted storage</h3>
+    <p>
+      All vault content is stored inside an encrypted database (SQLCipher), with files encrypted before
+      they are written. This includes imported media and documents, credentials, albums, decoy-vault
+      data, OCR text used for search, break-in evidence, and your on-device access log. This data is
+      accessible only after successful unlock and is never sent to us.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">04</span> Optional encrypted backup</h2>
+    <h3>Opt-in, end-to-end encrypted</h3>
+    <p>
+      Backup is off by default. If you choose to enable encrypted backup or cross-device sync, your data
+      is encrypted on your device <em>before</em> it is uploaded, and remains readable only with your
+      recovery phrase. The backup destination stores only an encrypted archive; neither we nor the
+      storage provider can decrypt it. If you never enable backup, nothing is ever uploaded.
+    </p>
+    <div class="note">
+      There is no password reset and no recovery back door. If you lose your device and your recovery
+      phrase, your data cannot be recovered by anyone, including us. This is intentional.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">05</span> Device permissions</h2>
+    <h3>Why the app asks for access</h3>
+    <p>Vault requests certain iOS permissions only to provide specific features. Access is used locally and is not transmitted to us.</p>
+    <ul>
+      <li><b>Camera</b> — to capture photos directly into the encrypted vault, and, if you enable break-in detection, to record a front-camera photo after repeated failed unlock attempts. Break-in capture is off by default and configurable in Settings.</li>
+      <li><b>Photo library</b> — to let you import selected items from your camera roll into the vault.</li>
+      <li><b>Location</b> — if break-in detection is enabled, to attach an approximate location to a recorded intruder event, stored only in your on-device log.</li>
+      <li><b>Face ID / biometrics</b> — handled by the iOS secure enclave to unlock the app. Biometric data never leaves the operating system and is never accessible to us; your PIN remains the key root and fallback.</li>
+      <li><b>Motion sensors</b> — if you enable shake-to-wipe, to detect the panic gesture. No motion data is stored or transmitted.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">06</span> Purchases &amp; subscriptions</h2>
+    <h3>Vault Pro</h3>
+    <p>
+      Vault Pro is offered as a subscription or one-time purchase processed by <b>Apple</b> through the
+      App Store. Apple handles your payment; we never receive your card details. To manage entitlements
+      across your devices we use <b>RevenueCat</b>, a subscription-management service that processes a
+      pseudonymous app user identifier and non-personal purchase/receipt information. This data is used
+      only to verify and restore purchases and is never linked to your vault contents.
+    </p>
+    <div class="note">
+      <span class="edit">Confirm before publishing:</span> keep this section only if RevenueCat is in your
+      build. If you use a different processor or none, edit accordingly. Apple's own handling of purchases
+      is governed by Apple's privacy policy.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">07</span> Analytics &amp; diagnostics</h2>
+    <h3>No behavioral tracking</h3>
+    <p>
+      Vault does not include advertising SDKs or third-party behavioral analytics, and does not build a
+      profile of you. We do not track your activity across apps or websites.
+    </p>
+    <div class="note">
+      <span class="edit">Confirm:</span> if you have added crash reporting (e.g. Firebase Crashlytics or
+      Sentry), disclose it here — state that crash logs may include device model and OS version, contain
+      no vault contents, and are used only to diagnose stability issues. If you ship with none, keep the
+      statement above as written.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">08</span> Password health &amp; breach checks</h2>
+    <h3>Checked privately</h3>
+    <p>
+      Password-health scoring and breach detection run on your device. Your passwords are never uploaded
+      in any form. Breach matching is performed so that a password is never exposed, and results are
+      shown only to you.
+    </p>
+    <div class="note">
+      <span class="edit">Confirm:</span> if breach checking sends a partial, anonymized hash prefix to an
+      external service (k-anonymity, e.g. Have I Been Pwned), disclose that here: only a short SHA-1 hash
+      prefix is sent, the full password never leaves the device, and the service cannot determine your
+      password. Remove this note if the check uses a fully bundled offline dataset.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">09</span> Data retention &amp; deletion</h2>
+    <h3>You are in control</h3>
+    <p>
+      Because your data lives on your device, you control its lifetime. You may permanently
+      destroy the entire vault at any time using Emergency Wipe or Shake-to-Wipe, which performs a
+      cryptographic erase — the master key is overwritten and discarded, rendering all encrypted data
+      permanently unreadable. Uninstalling the app also removes its local data.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">10</span> Security</h2>
+    <h3>How your data is protected</h3>
+    <ul>
+      <li>AES-256 encryption for all content, with keys derived on-device from your PIN.</li>
+      <li>SQLCipher-encrypted database; files encrypted before being written.</li>
+      <li>Biometric unlock gated by the iOS secure enclave, with PIN as fallback and key root.</li>
+      <li>Optional decoy/duress vaults, break-in detection, and cryptographic emergency wipe.</li>
+    </ul>
+    <p>
+      No system is perfectly secure, and you are responsible for safeguarding your PIN and recovery
+      phrase. We encourage keeping your recovery phrase stored safely offline.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">11</span> Children's privacy</h2>
+    <h3>Not directed to children</h3>
+    <p>
+      Vault is intended for general audiences and is not directed to children under 13 (or the minimum
+      age required in your jurisdiction). We do not knowingly collect personal information from children.
+      Since the app collects no personal data on our servers, no such information is gathered regardless
+      of age.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">12</span> Third-party services</h2>
+    <h3>Limited processors</h3>
+    <p>
+      The only third parties involved in normal use are Apple (app distribution and payment processing)
+      and, where applicable, our subscription processor for purchase verification. If you enable
+      encrypted backup, the storage provider you select holds only an encrypted, unreadable archive.
+      These parties never receive your decrypted vault contents.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">13</span> Changes to this policy</h2>
+    <h3>Updates</h3>
+    <p>
+      We may update this Privacy Policy to reflect changes to the app or legal requirements. When we do,
+      we will revise the "Effective" date above and, for material changes, provide notice within the app.
+      Continued use after an update constitutes acceptance of the revised policy.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="n">14</span> Contact us</h2>
+    <h3>Questions about your privacy</h3>
+    <p>
+      If you have any questions about this Privacy Policy or how the app handles data, contact us at:
+    </p>
+    <ul>
+      <li>Email: <span class="edit">ak.shrestha2052@gmail.com</span></li>
+      <li>Developer: <span class="edit">Akash Shrestha</span></li>
+    </ul>
+  </section>
+
+  <footer>
+</div>
+</body>
+</html>
